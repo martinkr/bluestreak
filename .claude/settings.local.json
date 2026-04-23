@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 ~/.claude/skills/codebase-visualizer/scripts/visualize.py /Users/mk/Sites/my-github/bluestreak)",
+      "Bash(open:*)",
+      "Bash(node:*)",
+      "Bash(npm test:*)",
+      "Bash(npm run:*)"
+    ]
+  }
+}
